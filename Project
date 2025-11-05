@@ -1,0 +1,168 @@
+<body class="sb-nav-fixed">
+
+    <nav class="sb-topnav navbar navbar-expand navbar-dark bd-dark">
+        <a class="navbar-brand" href="index.html"><img src="assets/Logo.png" width="80%" height="120%"
+                style="padding-top: 10px;"></a>
+        <button class="btn btn-link btn-sm order-1 order-lg-0" id="sidebarToggle" href="#"><i
+                class="fastfa-bars"></i></button>
+
+        <!--Navbar Search-->
+        <form class="d-none md-inline-block form-inline ml-auto mr-0 mr-md-3 my-2 my-md-0">
+            <div class="input-group">
+                <input class="form-control" type="text" placeholder="search for ..." aria-label="Search"
+                    aria-describedby="basic-addon2">
+                <div class="input-group-append">
+                    <button class="btn btn-primary"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+
+        </form>
+        <!--NavBar-->
+
+        <ul class="navbar-nav ml-auto m-md-0">
+
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" id="userDropdwn" href="#" role="button" data-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">
+                    <img src="assets/id.jpg" style="border-radius: 50%" width="50px">
+                </a>
+
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userDropdwn">
+                    <a class="dropdown-item" href="#">Settings</a>
+                    <a class="dropdown-item" href="#">Activity log</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="#" routerLink="/login" routerLinkActive="active">Logout</a>
+
+
+                </div>
+
+
+            </li>
+
+
+        </ul>
+
+
+    </nav>
+
+
+    <div id="layoutSidenav">
+        <div id="layoutSidenav_nav"></div>
+        <nav class="sb-sidenav-menu accordian sb-sidenav-dark" id="sidenavAccordian">
+            <div class="sb-sidenav-menu">
+                <div class="nav">
+                    <div class="sb-sidenav-menu-heading"> Core</div>
+                    <a class="nav-link" href="
+                    index.html">
+                        <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i>DashBoard</div>
+                    </a>
+                    <div class="sb-sinenav-menu-heading">
+                        Interface
+                    </div>
+                    <a class="nav-link collapsed" href="#" data-toggle="collapsed" data-target="#collapseLayouts"
+                        aria-controls="collapseLayouts">
+                        <div class="sb-nav-link-icon"><i class="fas fa-angle-down"></i></div>
+                        Home>
+                    </a>
+
+                </div>
+            </div>
+        </nav>
+
+        <div class="row">
+            <div class="col-xl-6">
+                <div class="card mb-4
+                ">
+                    <div class="card-header">
+                        <i class="fas fa-chart-area mr-1"></i>
+                        weekly analysis
+                    </div>
+                    <div class="card-body">
+                        <img src="assets/areachart.PNG" width="100%" height="20%" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-6">
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fas fa-chart-area mr-1"></i>
+                        Monthly report
+                    </div>
+                    <div class="card-body">
+                        <img src="assets/barchart.PNG" width="100%" height="20%" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-4">
+                <div class="card-header"><i class="fas fa-table mr-1"></i>Employee Data</div>
+            </div>
+            <div class="card-body">
+                <div class="table-responive">
+                    <table class="table table-boardered" id="datatable" width="100%" cellspacing="0">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Position</th>
+                                <th>office</th>
+                                <th>age</th>
+                                <th>start</th>
+                                <th>salary</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Tiger nixon</td>
+                                <td>System architecture</td>
+                                <td>Edinburgh</td>
+                                <td>61</td>
+                                <td>2011/04/25</td>
+                                <td>$320,000</td>
+                            </tr>
+                            <tr>
+                                <td>Garrret winters</td>
+                                <td>Acccounting</td>
+                                <td>Tokyo</td>
+                                <td>63</td>
+                                <td>2011/07/25</td>
+                                <td>$370,000</td>
+                            </tr>
+                            <tr>
+                                <td>Tiger nixon</td>
+                                <td>System architecture</td>
+                                <td>Edinburgh</td>
+                                <td>61</td>
+                                <td>2011/04/25</td>
+                                <td>$320,000</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+            </div>
+        </div>
+        </main>
+        <footer class="py-4 bg-light mt-auto">
+            <div class="container-fluid">
+                <div class="d-flex align-center justify-content-between small">
+                    <div class="text-muted">
+                        copyight &copy; Simplilearn 2021
+                    </div>
+                    <a href="#">Privacy Policy</a>&middot;
+                    <a href="#">Terms &amp; conditions</a>
+
+                </div>
+            </div>
+
+        </footer>
+    </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdeliver.net/npm/bootstrap@4.5.3/dist/s/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.8.0/Chart.min.js" crossorigin="anonymous"></script>
+    <script src="assets/demo/chart-area-demo.js"></script>
+    <script src="assets/demo/chart-bar-demo.js"></script>
+    <script src="https://cdn.database.net/1.10.20/js/jquery.dataTables.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.database.net/1.10.20/js/dataTables.bootstrap4.min.js" crossorigin="anonymous"></script>
+    <script src="assets/demo/datatables-demo.js"></script>
+</body>
